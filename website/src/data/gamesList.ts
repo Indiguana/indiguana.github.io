@@ -18,6 +18,7 @@ export const gamesList: GameEntry[] = [
 	{ slug: "ac4-black-flag", title: "Assassin's Creed IV: Black Flag", platform: "" },
 	{ slug: "ac3", title: "Assassin's Creed III", platform: "" },
 	{ slug: "ac-odyssey", title: "Assassin's Creed Odyssey", platform: "" },
+	{ slug: "ac-ezio-collection", title: "Assassin's Creed: The Ezio Collection", platform: "" },
 
 	{ slug: "spiderman-ps4", title: "Marvel's Spider-Man", platform: "" },
 	{ slug: "spiderman-miles-morales", title: "Marvel's Spider-Man: Miles Morales", platform: "" },
@@ -29,6 +30,7 @@ export const gamesList: GameEntry[] = [
 	{ slug: "ratchet-clank-crack-in-time", title: "Ratchet & Clank: A Crack in Time", platform: "" },
 
 	{ slug: "hitman-world-of-assassination", title: "Hitman: World of Assassination", platform: "" },
+	{ slug: "007-first-light", title: "007 First Light", platform: "" },
 
 	{ slug: "god-of-war", title: "God of War (2018)", platform: "" },
 	{ slug: "god-of-war-ragnarok", title: "God of War Ragnarök", platform: "" },
