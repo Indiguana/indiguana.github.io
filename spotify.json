@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-29T01:34:08.795Z",
+  "fetchedAt": "2026-12-29T08:59:28.659Z",
   "nowPlaying": {
-    "isPlaying": true,
-    "title": "Dracula",
-    "artist": "Tame Impala",
-    "album": "Deadbeat",
-    "art": "https://i.scdn.co/image/ab67616d00001e02208500450dcd0fd294d7bd3b",
-    "url": "https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA",
-    "progressMs": 101733,
-    "durationMs": 205308,
-    "playedAt": "2026-12-29T01:34:08.795Z"
+    "isPlaying": false,
+    "title": "One Thing",
+    "artist": "One Direction",
+    "album": "Up All Night",
+    "art": "https://i.scdn.co/image/ab67616d00001e024a5584795dc73860653a9a3e",
+    "url": "https://open.spotify.com/track/5G2c6FsfTzgYUzageCmfXY",
+    "progressMs": null,
+    "durationMs": 197600,
+    "playedAt": "2026-12-29T01:46:47.278Z"
   },
   "topArtists": [
     {
@@ -25,6 +25,12 @@
       "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
     },
     {
+      "name": "Justice",
+      "sub": "",
+      "art": "https://i.scdn.co/image/ab6761610000f17831f6a05c867dce1ef426c2e0",
+      "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+    },
+    {
       "name": "George Ezra",
       "sub": "",
       "art": "https://i.scdn.co/image/ab6761610000f178be936a26ceb9cbbdec7df15b",
@@ -35,12 +41,6 @@
       "sub": "",
       "art": "https://i.scdn.co/image/ab6761610000f1782f23c7e361cef62490f44057",
       "url": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
-    },
-    {
-      "name": "Justice",
-      "sub": "",
-      "art": "https://i.scdn.co/image/ab6761610000f17831f6a05c867dce1ef426c2e0",
-      "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
     }
   ],
   "topTracks": [
