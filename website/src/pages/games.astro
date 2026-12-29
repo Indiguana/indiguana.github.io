@@ -2,9 +2,9 @@
 import Layout from "../layouts/Layout.astro";
 import { currentlyPlaying } from "../data/currentlyPlaying";
 import { gamesList, type GameEntry } from "../data/gamesList";
-import { fetchCoverUrl } from "../lib/steamgriddb";
+import { fetchCoverUrl, fetchHeroUrl } from "../lib/steamgriddb";
 
-const currentCover = await fetchCoverUrl(currentlyPlaying.title);
+const currentArt = (await fetchHeroUrl(currentlyPlaying.title)) ?? (await fetchCoverUrl(currentlyPlaying.title));
 const hasBanner = Boolean(currentlyPlaying.title || currentlyPlaying.notes);
 
 const listWithCovers: { entry: GameEntry; cover: string | null }[] = await Promise.all(
@@ -18,7 +18,7 @@ const listWithCovers: { entry: GameEntry; cover: string | null }[] = await Promi
 
 		{
 			hasBanner && (
-				<div class="banner" style={currentCover ? `--bg: url(${currentCover})` : undefined}>
+				<div class="banner" style={currentArt ? `--bg: url(${currentArt})` : undefined}>
 					<div class="banner-inner">
 						<span class="eyebrow">Currently playing</span>
 						<h2>{currentlyPlaying.title || "Untitled"}</h2>
@@ -57,7 +57,10 @@ const listWithCovers: { entry: GameEntry; cover: string | null }[] = await Promi
 
 <style>
 	.games {
-		max-width: 960px;
+		/* <main> is a flex container, so without an explicit width the auto
+		   margins shrink the page to fit the banner title's length. */
+		width: 100%;
+		max-width: 796px;
 		margin: 0 auto;
 		padding: 3.5rem 1.5rem 5rem;
 	}
