@@ -1,68 +1,16 @@
 {
-  "fetchedAt": "2026-09-29T22:27:57.778Z",
-  "nowPlaying": null,
-  "topArtists": [
-    {
-      "name": "Dave",
-      "sub": "",
-      "art": "https://i.scdn.co/image/ab6761610000f1782f23c7e361cef62490f44057",
-      "url": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
-    },
-    {
-      "name": "Central Cee",
-      "sub": "",
-      "art": "https://i.scdn.co/image/ab6761610000f1786ce131983245fc2e6940f6c2",
-      "url": "https://open.spotify.com/artist/5H4yInM5zmHqpKIoMNAx4r"
-    },
-    {
-      "name": "Ed Sheeran",
-      "sub": "",
-      "art": "https://i.scdn.co/image/ab6761610000f178d55c95ad400aed87da52daec",
-      "url": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
-    },
-    {
-      "name": "Michael Jackson",
-      "sub": "",
-      "art": "https://i.scdn.co/image/ab6761610000f178997cc9a4aec335d46c9481fd",
-      "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
-    },
-    {
-      "name": "One Direction",
-      "sub": "",
-      "art": "https://i.scdn.co/image/6c89c662ad0ab75bc2af9a3ae2b16f811daced50",
-      "url": "https://open.spotify.com/artist/4AK6F7OLvEQ5QYCBNiQWHq"
-    }
-  ],
-  "topTracks": [
-    {
-      "name": "Far from Any Road",
-      "sub": "The Handsome Family",
-      "art": "https://i.scdn.co/image/ab67616d00004851851dd0306e2c810a5cf0d81d",
-      "url": "https://open.spotify.com/track/5tWPG0AU9LVjONRofHcLD0"
-    },
-    {
-      "name": "Sprinter",
-      "sub": "Dave, Central Cee",
-      "art": "https://i.scdn.co/image/ab67616d00004851dd9f1f94f2f9a10310a3d525",
-      "url": "https://open.spotify.com/track/6NYbDTmstd7JSUWl2hVBqR"
-    },
-    {
-      "name": "Funky Friday",
-      "sub": "Dave, Fredo",
-      "art": "https://i.scdn.co/image/ab67616d000048515a0c97dad7ffeba533299e46",
-      "url": "https://open.spotify.com/track/7qVMGBe36nf1IpbsyQf1MR"
-    },
-    {
-      "name": "Budapest",
-      "sub": "George Ezra",
-      "art": "https://i.scdn.co/image/ab67616d000048513a60095e50104070cc89ed9f",
-      "url": "https://open.spotify.com/track/2ixsaeFioXJmMgkkbd4uj1"
-    },
-    {
-      "name": "ICEMAN FREESTYLE",
-      "sub": "Central Cee",
-      "art": "https://i.scdn.co/image/ab67616d0000485110f5b59ee71a232bc0681445",
-      "url": "https://open.spotify.com/track/1vrHvLIgh1wjMFpjTr5bMu"
-    }
-  ]
+  "fetchedAt": "2026-12-29T01:33:26.754Z",
+  "nowPlaying": {
+    "isPlaying": true,
+    "title": "Dracula",
+    "artist": "Tame Impala",
+    "album": "Deadbeat",
+    "art": "https://i.scdn.co/image/ab67616d00001e02208500450dcd0fd294d7bd3b",
+    "url": "https://open.spotify.com/track/1NXbNEAcPvY5G1xvfN57aA",
+    "progressMs": 59680,
+    "durationMs": 205308,
+    "playedAt": "2026-12-29T01:33:26.754Z"
+  },
+  "topArtists": [],
+  "topTracks": []
 }
