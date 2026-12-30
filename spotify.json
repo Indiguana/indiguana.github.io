@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T22:47:25.642Z",
+  "fetchedAt": "2026-12-30T03:12:06.524Z",
   "nowPlaying": {
     "isPlaying": false,
     "title": "One Thing",
@@ -11,7 +11,38 @@
     "durationMs": 197600,
     "playedAt": "2026-12-29T01:46:47.278Z"
   },
-  "topArtists": [],
+  "topArtists": [
+    {
+      "name": "Central Cee",
+      "sub": "",
+      "art": "https://i.scdn.co/image/ab6761610000f1786ce131983245fc2e6940f6c2",
+      "url": "https://open.spotify.com/artist/5H4yInM5zmHqpKIoMNAx4r"
+    },
+    {
+      "name": "Justice",
+      "sub": "",
+      "art": "https://i.scdn.co/image/ab6761610000f17831f6a05c867dce1ef426c2e0",
+      "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
+    },
+    {
+      "name": "The Weeknd",
+      "sub": "",
+      "art": "https://i.scdn.co/image/ab6761610000f17889d3ba07127dd8c954bcb70f",
+      "url": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ"
+    },
+    {
+      "name": "George Ezra",
+      "sub": "",
+      "art": "https://i.scdn.co/image/ab6761610000f178be936a26ceb9cbbdec7df15b",
+      "url": "https://open.spotify.com/artist/2ysnwxxNtSgbb9t1m2Ur4j"
+    },
+    {
+      "name": "Dave",
+      "sub": "",
+      "art": "https://i.scdn.co/image/ab6761610000f1782f23c7e361cef62490f44057",
+      "url": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK"
+    }
+  ],
   "topTracks": [
     {
       "name": "Starting From Zero (feat. Michael McDonald)",
@@ -20,10 +51,10 @@
       "url": "https://open.spotify.com/track/4aSJI008v2tY51cxHprCY9"
     },
     {
-      "name": "Last Thing You Need (from GTAVI: The Album)",
-      "sub": "Morgan Wallen, Grand Theft Auto VI",
-      "art": "https://i.scdn.co/image/ab67616d00004851322b8ded39dc108536090089",
-      "url": "https://open.spotify.com/track/5qGziX9216V8hKJjGg8RtH"
+      "name": "GASS (feat. Travis Scott)",
+      "sub": "Nemzzz, Travis Scott",
+      "art": "https://i.scdn.co/image/ab67616d000048513adc10de85a4d8d677dcdb55",
+      "url": "https://open.spotify.com/track/4TtFvGGps7haO0XbmhVz2y"
     },
     {
       "name": "Blood In Your Eyes (from GTAVI: The Album)",
@@ -32,16 +63,16 @@
       "url": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj"
     },
     {
-      "name": "Let's Rock",
-      "sub": "Kodak Black, Don Toliver",
-      "art": "https://i.scdn.co/image/ab67616d000048516c5ca989e992f812b88c964d",
-      "url": "https://open.spotify.com/track/3MHXtz0Qu0ksVGcvlp7Mfu"
+      "name": "Last Thing You Need (from GTAVI: The Album)",
+      "sub": "Morgan Wallen, Grand Theft Auto VI",
+      "art": "https://i.scdn.co/image/ab67616d00004851322b8ded39dc108536090089",
+      "url": "https://open.spotify.com/track/5qGziX9216V8hKJjGg8RtH"
     },
     {
-      "name": "GASS (feat. Travis Scott)",
-      "sub": "Nemzzz, Travis Scott",
-      "art": "https://i.scdn.co/image/ab67616d000048513adc10de85a4d8d677dcdb55",
-      "url": "https://open.spotify.com/track/4TtFvGGps7haO0XbmhVz2y"
+      "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
+      "sub": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+      "art": "https://i.scdn.co/image/ab67616d00004851f5c39659ecbfe9caadcd00b5",
+      "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
     }
   ]
 }
