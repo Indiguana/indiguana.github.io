@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-30T03:12:06.524Z",
+  "fetchedAt": "2026-12-30T11:02:14.466Z",
   "nowPlaying": {
     "isPlaying": false,
-    "title": "One Thing",
-    "artist": "One Direction",
-    "album": "Up All Night",
-    "art": "https://i.scdn.co/image/ab67616d00001e024a5584795dc73860653a9a3e",
-    "url": "https://open.spotify.com/track/5G2c6FsfTzgYUzageCmfXY",
+    "title": "Geronimo",
+    "artist": "Sheppard",
+    "album": "Bombs Away",
+    "art": "https://i.scdn.co/image/ab67616d00001e028a99868b5a57469de83fb9ba",
+    "url": "https://open.spotify.com/track/0qt5f5EL92o8Snzopsv0en",
     "progressMs": null,
-    "durationMs": 197600,
-    "playedAt": "2026-12-29T01:46:47.278Z"
+    "durationMs": 218227,
+    "playedAt": "2026-12-29T01:49:18.208Z"
   },
   "topArtists": [
     {
@@ -17,12 +17,6 @@
       "sub": "",
       "art": "https://i.scdn.co/image/ab6761610000f1786ce131983245fc2e6940f6c2",
       "url": "https://open.spotify.com/artist/5H4yInM5zmHqpKIoMNAx4r"
-    },
-    {
-      "name": "Justice",
-      "sub": "",
-      "art": "https://i.scdn.co/image/ab6761610000f17831f6a05c867dce1ef426c2e0",
-      "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
     },
     {
       "name": "The Weeknd",
@@ -35,6 +29,12 @@
       "sub": "",
       "art": "https://i.scdn.co/image/ab6761610000f178be936a26ceb9cbbdec7df15b",
       "url": "https://open.spotify.com/artist/2ysnwxxNtSgbb9t1m2Ur4j"
+    },
+    {
+      "name": "Justice",
+      "sub": "",
+      "art": "https://i.scdn.co/image/ab6761610000f17831f6a05c867dce1ef426c2e0",
+      "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
     },
     {
       "name": "Dave",
@@ -63,16 +63,16 @@
       "url": "https://open.spotify.com/track/4h3tY2zV4easaHEAbHVmgj"
     },
     {
-      "name": "Last Thing You Need (from GTAVI: The Album)",
-      "sub": "Morgan Wallen, Grand Theft Auto VI",
-      "art": "https://i.scdn.co/image/ab67616d00004851322b8ded39dc108536090089",
-      "url": "https://open.spotify.com/track/5qGziX9216V8hKJjGg8RtH"
-    },
-    {
       "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
       "sub": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
       "art": "https://i.scdn.co/image/ab67616d00004851f5c39659ecbfe9caadcd00b5",
       "url": "https://open.spotify.com/track/0WEuqfPZ0VKCcvywq4BVEd"
+    },
+    {
+      "name": "Last Thing You Need (from GTAVI: The Album)",
+      "sub": "Morgan Wallen, Grand Theft Auto VI",
+      "art": "https://i.scdn.co/image/ab67616d00004851322b8ded39dc108536090089",
+      "url": "https://open.spotify.com/track/5qGziX9216V8hKJjGg8RtH"
     }
   ]
 }
