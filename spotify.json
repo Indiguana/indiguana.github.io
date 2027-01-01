@@ -1,15 +1,15 @@
 {
-  "fetchedAt": "2026-12-31T06:59:51.965Z",
+  "fetchedAt": "2027-01-01T02:00:20.151Z",
   "nowPlaying": {
-    "isPlaying": false,
-    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-    "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-    "album": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-    "art": "https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced",
-    "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
-    "progressMs": null,
-    "durationMs": 224877,
-    "playedAt": "2026-12-31T02:41:37.909Z"
+    "isPlaying": true,
+    "title": "From Now On",
+    "artist": "Hugh Jackman, The Greatest Showman Ensemble",
+    "album": "The Greatest Showman (Original Motion Picture Soundtrack)",
+    "art": "https://i.scdn.co/image/ab67616d00001e02128057b40732c042c86de1dd",
+    "url": "https://open.spotify.com/track/3IkWmgGsXbsafrunwPojXO",
+    "progressMs": 100906,
+    "durationMs": 349560,
+    "playedAt": "2027-01-01T02:00:20.151Z"
   },
   "topArtists": [
     {
@@ -45,16 +45,16 @@
   ],
   "topTracks": [
     {
-      "name": "Starting From Zero (feat. Michael McDonald)",
-      "sub": "Justice, Michael McDonald, Grand Theft Auto VI",
-      "art": "https://i.scdn.co/image/ab67616d00004851f5c39659ecbfe9caadcd00b5",
-      "url": "https://open.spotify.com/track/4aSJI008v2tY51cxHprCY9"
-    },
-    {
       "name": "GASS (feat. Travis Scott)",
       "sub": "Nemzzz, Travis Scott",
       "art": "https://i.scdn.co/image/ab67616d000048513adc10de85a4d8d677dcdb55",
       "url": "https://open.spotify.com/track/4TtFvGGps7haO0XbmhVz2y"
+    },
+    {
+      "name": "Starting From Zero (feat. Michael McDonald)",
+      "sub": "Justice, Michael McDonald, Grand Theft Auto VI",
+      "art": "https://i.scdn.co/image/ab67616d00004851f5c39659ecbfe9caadcd00b5",
+      "url": "https://open.spotify.com/track/4aSJI008v2tY51cxHprCY9"
     },
     {
       "name": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard)",
